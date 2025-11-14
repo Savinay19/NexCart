@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+🛒 NexCart – The Next-Generation E-Commerce Platform
+NexCart is a modern, feature-rich e-commerce application designed to deliver a seamless online shopping experience. Built with performance, scalability, and user convenience in mind, NexCart simplifies product browsing, ordering, and management for both customers and administrators.
 
-## Getting Started
+✨ Key Features
+🔹 Smart Product Catalog
+Browse products with advanced filters, categories, and search functionality for faster discovery.
+🔹 Secure User Authentication
+Supports customer accounts, admin login, role-based access, and secure sessions.
+🔹 Shopping Cart & Checkout
+Add, update, and manage cart items with a smooth checkout flow and order summary.
+🔹 Order Management System
+Admins can track orders, update status, manage inventory, and monitor analytics.
+🔹 Wishlist & Favorites
+Users can save products for later and build personalized wishlists.
+🔹 Responsive & Modern UI
+Designed for all screens—mobile, tablet, and desktop.
 
-First, run the development server:
+🧑‍💻 Tech Stack
+Frontend: HTML, CSS, JavaScript
+Backend: Node.js 
+Database: MongoDB
+Tools: REST APIs, JWT Auth, MVC Architecture
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+📌 Project Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+NexCart aims to redefine online shopping with clean UI, powerful features, and smooth performance. Whether it’s browsing the catalog, placing orders, or managing products, NexCart provides an intuitive and hassle-free experience for users and admins.
